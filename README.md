@@ -10,6 +10,7 @@ I build simulators and small machine learning models, then test them against sim
 ### Research
 
 - **Getting started with [Edward Oughton's](https://science.gmu.edu/directory/edward-oughton) research group at George Mason University.** The group studies how space weather, such as solar storms, affects satellites and the people and businesses that rely on them. [Read the university's overview](https://www.gmu.edu/news/2026-10/nsf-grants-support-novel-space-weather-prediction-models-and-cybersecurity-could-help).
+- **Getting started with the [DREAMS Lab](https://dreams-lab.github.io/) at Arizona State University, led by [Jnaneshwar Das](https://search.asu.edu/profile/3327973).** The lab builds robots that explore and map land, water and other worlds, and tests their missions in detailed virtual copies of real places, including the Moon's south pole. I've started by reviewing its [public simulation code](https://github.com/DREAMS-lab/digital-twins).
 - **Independent research on robot navigation.** I'm studying how a mobile robot can keep finding good paths when its surroundings change and it has little time to compute. It's at an early stage: I'm building and testing established path planners to compare against, and there are no results yet.
 
 ### Awards
