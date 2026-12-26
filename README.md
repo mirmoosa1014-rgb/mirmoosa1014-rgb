@@ -7,6 +7,11 @@ I build simulators and small machine learning models, then test them against sim
 
 **Contact:** [mirmoosa1014@gmail.com](mailto:mirmoosa1014@gmail.com)
 
+### Research
+
+- **Getting started with [Edward Oughton's](https://science.gmu.edu/directory/edward-oughton) research group at George Mason University.** The group studies how space weather, such as solar storms, affects satellites and the people and businesses that rely on them. [Read the university's overview](https://www.gmu.edu/news/2026-10/nsf-grants-support-novel-space-weather-prediction-models-and-cybersecurity-could-help).
+- **Independent research on robot navigation.** I'm studying how a mobile robot can keep finding good paths when its surroundings change and it has little time to compute. It's at an early stage: I'm building and testing established path planners to compare against, and there are no results yet.
+
 ### Awards
 
 - **2nd place, ISRC:** Synthetic Sentinels (team project)
