@@ -24,9 +24,10 @@ I build simulators and small machine learning models, then test them against sim
 | :-- | :-- | :-- |
 | **[VitalSign](https://github.com/mirmoosa1014-rgb/VitalSign)** | Recognizes 12 emergency ASL signs from video and speaks them for ER intake staff. It stays silent when its confidence is too low. Solo project. | 95.4% accuracy on 219 test clips, but 41.7% on 48 of my own webcam clips. Closing that gap is the next problem. |
 | **[SwarmOps AI](https://github.com/mirmoosa1014-rgb/swarmops-ai)** | Simulates a warehouse robot fleet and compares three ways to assign jobs, with a live FastAPI and React console. | No collisions recorded in 270 runs. Learned dispatch beat the distance rule on ordinary layouts but lost to the congestion rule. |
-| **[OrbitGuard AI](https://github.com/mirmoosa1014-rgb/orbitguard-ai)** | Simulates satellite close approaches with orbit propagation, Kalman filtering and a 3D replay. | The orbit-aware filter cut position error from 140 m to 79 m. My learned ranker lost to sorting by distance. |
+| **[OrbitGuard AI](https://github.com/mirmoosa1014-rgb/orbitguard-ai)** | Simulates satellite close approaches with orbit propagation, Kalman filtering and a 3D replay. | The orbit-aware filter cut closest-approach forecast error from 3.4 km to 65 m in simulation. My learned ranker lost to sorting by distance. |
 | **[Flood Drone Research](https://github.com/mirmoosa1014-rgb/flood-drone-research)** | Prototype for estimating water depth at low road crossings, with checks that reject bad sensor readings. | 2.3 cm average forecast error versus 6.1 cm for the baseline, on simulated storms. |
 | **[CircuitForge](https://github.com/mirmoosa1014-rgb/circuit-forge)** | Digital logic editor with waveforms, shared editing and Verilog export. | All 1,024 input and operation combinations of its example ALU are checked. |
+| **[TransitWeave](https://github.com/mirmoosa1014-rgb/transitweave)** | Searches for planet transits hidden in starlight that varies on its own, with an interactive phase-folding viewer. | Detrending raised recovered signals from 8.8% to 70.8% of 216 synthetic test cases. |
 | **[Ball-balancing plate](https://github.com/mirmoosa1014-rgb/ball-balancing-plate)** | Arduino firmware for a three-servo plate that senses a ball by touchscreen and tilts to center it, 50 times a second. | In progress: the firmware is written, but it isn't balancing a ball yet. |
 
 ### Team projects
@@ -39,7 +40,7 @@ Both built with [Krish Bharadiya](https://github.com/TheRollerBlader).
 ### More projects
 
 - **Chips and computer architecture:** [`rowturn`](https://github.com/mirmoosa1014-rgb/rowturn) (memory scheduling) · [`cacheharbor`](https://github.com/mirmoosa1014-rgb/cacheharbor) (cache sharing) · [`branchscope`](https://github.com/mirmoosa1014-rgb/branchscope) (branch prediction) · [`scrubledger`](https://github.com/mirmoosa1014-rgb/scrubledger) (memory error correction) · [`thermalrelay`](https://github.com/mirmoosa1014-rgb/thermalrelay) (processor heat control) · [`chip-sentinel-ai`](https://github.com/mirmoosa1014-rgb/chip-sentinel-ai) (circuit fault finding)
-- **Astronomy:** [`starstack`](https://github.com/mirmoosa1014-rgb/starstack) (image stacking) · [`transitweave`](https://github.com/mirmoosa1014-rgb/transitweave) (planet transit search)
+- **Astronomy:** [`starstack`](https://github.com/mirmoosa1014-rgb/starstack) (image stacking)
 - **Environment and sensing:** [`floodlens-ai`](https://github.com/mirmoosa1014-rgb/floodlens-ai) (flood sensor placement) · [`soilquest-ai`](https://github.com/mirmoosa1014-rgb/soilquest-ai) (soil survey planning) · [`fieldzero`](https://github.com/mirmoosa1014-rgb/fieldzero) (sensor calibration)
 - **Drones and control:** [`aeromapper-ai`](https://github.com/mirmoosa1014-rgb/aeromapper-ai) (survey route planning) · [`hover-lab`](https://github.com/mirmoosa1014-rgb/hover-lab) (altitude control)
 
